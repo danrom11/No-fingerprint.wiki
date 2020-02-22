@@ -1,4 +1,4 @@
-# FAQ
+
 **Q: What is it?**
 
 **A:** This is an application that can hide your browser fingerprint, and your IP address, if you want this.
