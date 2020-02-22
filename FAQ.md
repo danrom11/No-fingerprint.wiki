@@ -17,6 +17,10 @@ In the future it is planned to make an installer.
 **A:** To do this, you need to purchase a key for $ 4.99 or 320 rubles
 By the link (https://money.yandex.ru/to/4100110071715120)
 After, enter your email in the comment and pay  4.99$ or 320₽
+
+**Q: Can I use the application for free?**
+
+**A:** Yes there is a free version, you can download it for free and use.
 # RU
 **Q: Что это?**
 
@@ -36,5 +40,9 @@ After, enter your email in the comment and pay  4.99$ or 320₽
 **A:** Для этого вам необходимо приобрести ключ за 4,99 доллара или 320 рублей
 По ссылке (https://money.yandex.ru/to/4100110071715120)
 После этого введите свой адрес электронной почты в комментарии и заплатите 4.99 $ или 320₽
+
+**В: Могу ли я использовать приложение бесплатно?**
+
+**A:** Да, есть бесплатная версия, вы можете скачать ее бесплатно и использовать.
 
 
