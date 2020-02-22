@@ -15,7 +15,7 @@ In the future it is planned to make an installer.
 **Q: When entering the application require a key. Where to get it?**
 
 **A:** To do this, you need to purchase a key for $ 4.99 or 320 rubles
-By the link (https://money.yandex.ru/to/4100110071715120)
+By the link (https://money.yandex.ru/to/4100110071715120/320)
 After, enter your email in the comment and pay  4.99$ or 320₽
 
 **Q: Can I use the application for free?**
@@ -38,7 +38,7 @@ After, enter your email in the comment and pay  4.99$ or 320₽
 **Q: При входе в приложение требуется ключ. Где взять?**
 
 **A:** Для этого вам необходимо приобрести ключ за 4,99 доллара или 320 рублей
-По ссылке (https://money.yandex.ru/to/4100110071715120)
+По ссылке (https://money.yandex.ru/to/4100110071715120/320)
 После этого введите свой адрес электронной почты в комментарии и заплатите 4.99 $ или 320₽
 
 **В: Могу ли я использовать приложение бесплатно?**
